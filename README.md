@@ -1,6 +1,6 @@
 # WPBL 2026 Pitch Movement in 3D
 
-Live page: https://bwoodrum3.github.io/wpbl_pitch_plots/ (once GitHub Pages is enabled on the `/docs` folder)
+Live page: https://bwoodrum3.github.io/wpbl_pitch_plots/
 
 An interactive 3D scatterplot of every tracked WPBL 2026 pitch. Open `docs/index.html` in any browser, or view it on GitHub Pages.
 
